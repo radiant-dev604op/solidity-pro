@@ -10,7 +10,7 @@ describe("Sample Apps / Sample Contract", function () {
     await contract.deployed();
   });
 
-  it("Should be able to verify all variables", async function () {
+  it("Should be able to verify all variable values", async function () {
     await contract.setAge(40);
     await contract.setName("John Doe");
 
